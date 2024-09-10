@@ -1,1 +1,1 @@
-# SOFTWARE REQUIREMENTS SPECIFICATION for JU EXPRESS - BUS TICKET BOOKING APPLICATION
+# Software Requirments Specification for JU EXPRESS - Bus Ticket Booking Appliacation
