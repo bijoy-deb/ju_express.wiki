@@ -83,9 +83,6 @@ Widget build(BuildContext context) {<br />
   );<br />
 }<br />
 
-Widget _buildButton() {<br />
-  return ElevatedButton(onPressed: () {}, child: Text('Click Me'));<br />
-}<br />
 ### Code Length:
 80 characters is a good maximum line length. For longer lines, consider breaking them.<br />
 
