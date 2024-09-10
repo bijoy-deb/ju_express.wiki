@@ -1,21 +1,21 @@
 # Documentation Tool: dart doc
-The dart doc command generates HTML reference documentation for Dart source code.</br>
+The dart doc command generates HTML reference documentation for Dart source code.<br />
 
-## Installation Process:</br>
-$ cd my_package</br>
-$ dart pub get</br>
-$ dart doc .</br>
-Documenting my_package...</br>
+## Installation Process:<br />
+$ cd my_package<br />
+$ dart pub get<br />
+$ dart doc .<br />
+Documenting my_package...<br />
 ...</br>
-Success! Docs generated into /Users/me/projects/my_package/doc/api</br>
+Success! Docs generated into /Users/me/projects/my_package/doc/api<br />
 
-## View local docs</br>
-dart pub global activate dhttpd</br>
-dart pub global run dhttpd --path doc/api</br>
+## View local docs<br />
+dart pub global activate dhttpd<br />
+dart pub global run dhttpd --path doc/api<br />
 
-To then read the generated docs in your browser, open the link that dhttpd outputs, usually </br>
-http://localhost:8080.</br>
+To then read the generated docs in your browser, open the link that dhttpd outputs, usually <br />
+http://localhost:8080.<br />
 
-Check details on here</br>
-Link: [dart doc](https://dart.dev/tools/dart-doc)
+Check details on here<<br />
+Link: [dart doc](https://dart.dev/tools/dart-doc)<br />
 
