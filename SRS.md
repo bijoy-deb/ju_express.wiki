@@ -100,16 +100,45 @@ Operating environment of JU EXPRESS - BUS TICKET BOOKING APPLICATION is listed b
 # Chapter 3: System Features
 ## 3.1 Functional Requirements
 
-1. **As a guest user**<br />
+**1. As a guest user**<br />
      I want to search for the trip<br />
      **so that**, I can book seats. <br />
      **Confirmation**<br />
-     **•** To search trips, users must specify the Origin, Destination, and Date.<br />
-    **•** User will get available trips based on the searched route.<br />
-    **•** After choosing one trip, the user will select the required seats.<br />
-    **•** User has to insert contact details(Name, Mobile number, Passenger type, etc.), select boarding and dropping points.<br />
-    **•** After confirming the information, the user will get the option to select a payment gateway. Meantime, the seats will be reserved temporarily.<br />
-   **•** By selecting a payment gateway the user will pay the fare. Users can issue a ticket using the Pay Later option. Mainly they will pay the amount on the bus. Also, using a credit account they can issue tickets as well.<br />
-   **•** After payment, the user will get the ticket. They will get it via mail/SMS as well.<br />
+      **•** To search trips, users must specify the Origin, Destination, and Date.<br />
+      **•** User will get available trips based on the searched route.<br />
+      **•** After choosing one trip, the user will select the required seats.<br />
+      **•** User has to insert contact details(Name, Mobile number, Passenger type, etc.), select boarding and dropping points.<br />
+      **•** After confirming the information, the user will get the option to select a payment gateway. Meantime, the seats will be reserved temporarily.<br />
+      **•** By selecting a payment gateway the user will pay the fare. Users can issue a ticket using the Pay Later option. Mainly they will pay the amount on the bus. Also, using a credit account they can issue tickets as well.<br />
+      **•** After payment, the user will get the ticket. They will get it via mail/SMS as well.<br />
+
+
+**2. As a guest user**<br />
+     I want to download the tickets<br />
+     **so that,** I can get a copy of the tickets.<br />
+     **Confirmation**<br />
+       **•** In case, the user loses the ticket, they can re-download the ticket using PNR and mobile number.<br />
+
+**3. As a guest user** <br />
+     I want to send a cancellation request for the tickets<br />
+     **so that,** I can cancel my ticket.<br />
+     **Confirmation**<br />
+       **•** Using PNR and mobile users can send ticket cancellation requests. If it’s eligible to cancel, then it will send a request to the admin panel.<br />
+
+**4. As a guest user**<br />
+     I want to get a popular bus trips<br />
+     **so that,** I can book tickets quickly.<br />
+     **Confirmation**<br />
+       **•** User can search trips from popular bus trips. It will redirect to the trip list.<br />
+
+**5. As a new user**
+     I want to register by creating a username and password<br />
+     **so that,** the system can remember me and my data.
+     **Confirmation**<br />
+       **•** User will fill up name, mobile number, email, and password.<br />
+       **•** After submitting it will go to the OTP page.The user will get the OTP on his mobile or email.<br />
+       **•** Once verified the OTP user will be updated as a registered customer.<br />
+       **•** If the customer didn’t complete the OTP process. In this case, they have to verify before login. That means the system will keep their data as well.<br />
+
 
 
