@@ -140,5 +140,20 @@ Operating environment of JU EXPRESS - BUS TICKET BOOKING APPLICATION is listed b
        **•** Once verified the OTP user will be updated as a registered customer.<br />
        **•** If the customer didn’t complete the OTP process. In this case, they have to verify before login. That means the system will keep their data as well.<br />
 
+**6. As a registered user**<br />
+     I want to log in with my username and password<br />
+    ** so that,** the system can authenticate me and I will be able to access the features that are only for registered users.<br />
+    **Confirmation**<br />
+      **•** Using username and password users will log in. The username can be a mobile number or email.<br />
+      **•** If the customer didn’t complete the OTP process. In this case, they have to verify before login.<br />
+
+**7. As a registered user**<br />
+     I want to reset my password<br />
+     **so that,** I can retrieve my password.<br />
+     **Confirmation**<br />
+      **•** The user will get the forget password option on the login page.<br />
+      **•** To verify the user, the system will send an OTP to mobile/email. Using the OTP user can set a new password.<br />
+
+
 
 
