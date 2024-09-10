@@ -4,7 +4,10 @@ Prepared by:<br />
 **Bijoy Chandra Debnath (CSE202301140)**<br />
 
 Submitted to:<br />
-**Dr. Md. Musfique Anwar Associate Professor, CSE JU** <br />
+**Dr. Md. Musfique Anwar**<br />
+**Associate Professor**<br />
+**Dept. of CSE**<br />
+**Jahangirnagar University**<br />
 
 ### Version 1.0
 
