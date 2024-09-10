@@ -97,4 +97,19 @@ Operating environment of JU EXPRESS - BUS TICKET BOOKING APPLICATION is listed b
 • Users will have a stable internet connection to use the app.<br />
 • Users are familiar with mobile browsing and can interact with applications.<br />
 
+# Chapter 3: System Features
+## 3.1 Functional Requirements
+
+1. **As a guest user**<br />
+     I want to search for the trip<br />
+     **so that**, I can book seats. <br />
+     **Confirmation**<br />
+     **•** To search trips, users must specify the Origin, Destination, and Date.<br />
+    **•** User will get available trips based on the searched route.<br />
+    **•** After choosing one trip, the user will select the required seats.<br />
+    **•** User has to insert contact details(Name, Mobile number, Passenger type, etc.), select boarding and dropping points.<br />
+    **•** After confirming the information, the user will get the option to select a payment gateway. Meantime, the seats will be reserved temporarily.<br />
+   **•** By selecting a payment gateway the user will pay the fare. Users can issue a ticket using the Pay Later option. Mainly they will pay the amount on the bus. Also, using a credit account they can issue tickets as well.<br />
+   **•** After payment, the user will get the ticket. They will get it via mail/SMS as well.<br />
+
 
