@@ -2,7 +2,7 @@
 
 Prepared by:<br />
 **Bijoy Chandra Debnath**<br />
-**ID: CSE202301140)**<br />
+**ID: CSE202301140**<br />
 **Batch: 31st**<br />
 
 Submitted to:<br />
@@ -54,4 +54,47 @@ This application will offer a user-friendly interface for customers to search fo
 1. Due to unstable connectivity between the payment gateway and application, pas- sengers might not get a ticket even after paying.<br />
 2. An Insecure payment process might expose passengers to fraud or theft.<br />
 3. Error in confirming ticket might lose passengers.<br />
+
+
+# Chapter 1: Overall Description
+## 2.1 Product Perspective
+”JU EXPRESS - BUS TICKET BOOKING APPLICATION” is a cloud-based mobile application where passengers can book tickets easily by paying using a payment gateway. It will reduce time, and hassle than manual ticket booking from the counter. For easy management, passengers will get profile management where they can use credit accounts, due ticket issues and request to cancel a ticket.<br />
+
+## 2.2 User Classes and Characteristics
+”JU EXPRESS - BUS TICKET BOOKING APPLICATION” has 2 types of users. • Guest User<br />
+• Registered User<br />
+Guest users will be able to book tickets using instant payment, download tickets, and send a request to cancel tickets with public data.
+With the guest user features the registered users will get a user profile where they can manage credit accounts, check booking history, and deposit to credit accounts and statements.<br />
+
+## 2.3 Product Functions<br />
+
+1. Searching for bus trips by origin, destination, and date.<br />
+2. Selecting trips and seats.<br />
+3. Completing ticket purchases with various payment methods(Instant, Due, Credit). <br />
+4. Downloading tickets<br />
+5. Requesting ticket cancellations<br />
+6. User profile management (signup, sign-in, password reset, profile update)<br />
+7. Viewing booking history<br />
+8. Managing credit deposits<br />
+9. Viewing transaction statements<br />
+
+## 2.4 Operating Environment
+Operating environment of JU EXPRESS - BUS TICKET BOOKING APPLICATION is listed below:<br />
+
+• Operating System: Android, iOS<br />
+• Database: SQLite<br />
+• Programming Language: Dart<br />
+• Framework: Flutter<br />
+
+##2.5 Constraints
+• The app should be designed for both iOS and Android platforms. <br />
+• The app must ensure a smooth user experience with minimal downtime.<br />
+• The app must comply with applicable data protection laws and payment security standards.<br />
+• This app should be run on a standard amount of devices.<br />
+• This app has to be developed within 1 month.<br />
+
+## 2.6 Assumptions and Dependencies
+• Users will have a stable internet connection to use the app.<br />
+• Users are familiar with mobile browsing and can interact with applications.<br />
+
 
