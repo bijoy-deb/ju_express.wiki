@@ -6,7 +6,7 @@
 Variable names should use camelCase. This means the first word is in lowercase, and the first letter of subsequent words is capitalized.
 Example:
 
-var selectedSeatsPrice;
+var selectedSeatsPrice;\n
 bool isSuccessfulPayment = true;
 bool hasSeatBookPermission = false;
 
