@@ -1,12 +1,12 @@
 # Software Requirments Specification for JU EXPRESS - Bus Ticket Booking Application
 
 Prepared by:<br />
-## Bijoy Chandra Debnath 
+**Bijoy Chandra Debnath**<br />
 **ID: CSE202301140)**<br />
 **Batch: 31st**<br />
 
 Submitted to:<br />
-## Dr. Md. Musfique Anwar<br />
+**Dr. Md. Musfique Anwar**<br />
 **Associate Professor**<br />
 **Dept. of CSE**<br />
 **Jahangirnagar University**<br />
