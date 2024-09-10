@@ -3,14 +3,14 @@
 
 ## Naming Conventions
 ### Variable Name:
-Variable names should use camelCase. This means the first word is in lowercase, and the first letter of subsequent words is capitalized.
-Example:
+Variable names should use camelCase. This means the first word is in lowercase, and the first letter of subsequent words is capitalized.<br />
+Example:<br />
 
-var selectedSeatsPrice;\n
-bool isSuccessfulPayment = true;
-bool hasSeatBookPermission = false;
+var selectedSeatsPrice;<br />
+bool isSuccessfulPayment = true;<br />
+bool hasSeatBookPermission = false;<br />
 
-For boolean variables, prefix with is/has/should/was, following the convention of reflecting their true/false nature.
+For boolean variables, prefix with is/has/should/was, following the convention of reflecting their true/false nature.<br />
 
 
 ### Constant Names:
