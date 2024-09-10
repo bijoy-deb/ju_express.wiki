@@ -56,7 +56,7 @@ This application will offer a user-friendly interface for customers to search fo
 3. Error in confirming ticket might lose passengers.<br />
 
 
-# Chapter 1: Overall Description
+# Chapter 2: Overall Description
 ## 2.1 Product Perspective
 ”JU EXPRESS - BUS TICKET BOOKING APPLICATION” is a cloud-based mobile application where passengers can book tickets easily by paying using a payment gateway. It will reduce time, and hassle than manual ticket booking from the counter. For easy management, passengers will get profile management where they can use credit accounts, due ticket issues and request to cancel a ticket.<br />
 
@@ -86,7 +86,7 @@ Operating environment of JU EXPRESS - BUS TICKET BOOKING APPLICATION is listed b
 • Programming Language: Dart<br />
 • Framework: Flutter<br />
 
-##2.5 Constraints
+## 2.5 Constraints
 • The app should be designed for both iOS and Android platforms. <br />
 • The app must ensure a smooth user experience with minimal downtime.<br />
 • The app must comply with applicable data protection laws and payment security standards.<br />
