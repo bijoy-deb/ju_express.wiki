@@ -70,7 +70,7 @@ int addNumbers(int a, int b) {<br />
 
 ## Flutter Specific Guidelines:<br />
 ### Build Methods:<br />
-Keep your widget build methods clean. Use helper methods or break down large widgets into smaller widgets.<br />
+Need to keep the widget build methods clean. So, we need to use helper methods or break down large widgets into smaller widgets.<br />
 **Example:**<br />
 
 @override<br />
@@ -80,15 +80,6 @@ Widget build(BuildContext context) {<br />
       title: Text('Home'),<br />
     ),<br />
     body: _buildBody(),<br />
-  );<br />
-}<br />
-
-Widget _buildBody() {<br />
-  return Column(<br />
-    children: [<br />
-      Text('Welcome to Flutter'),<br />
-      _buildButton(),<br />
-    ],<br />
   );<br />
 }<br />
 
