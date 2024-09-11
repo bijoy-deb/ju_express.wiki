@@ -180,25 +180,21 @@ Operating environment of JU EXPRESS - BUS TICKET BOOKING APPLICATION is listed b
       I want to check my statement<br />
       **so that,** I can see details of my transactions.<br />
       **Confirmation**<br />
-     • The logged-in user will get the statement menu.<br />
-     • The user will search transactions for a specific date range.<br />
+      • The logged-in user will get the statement menu.<br />
+      • The user will search transactions for a specific date range.<br />
 
 
 ## 3.2 Non-Functional Requirements<br />
-
     **1. Performance**<br />
         • The app should respond quickly to user inputs, with minimal delays.<br />
         • The app should support high loads during peak booking periods without crashing or slowing down.<br />
-
     **2. Security**<br />
         • The app must ensure data security.<br />
         • User profiles and sensitive information should be protected from unauthorized access.<br />
         • The payment process must have to be a secure way.<br />
-
     **3. Compatibility**<br />
         • The app should work on both iOS and Android platforms.<br />
         • The app should be compatible with various screen sizes and orientations.<br />
-
       4. The app should ensure reliability without crashing or unexpected errors.<br />
       5. Make sure the scalability with potential feature updates and increase user traffic.<br />
 
