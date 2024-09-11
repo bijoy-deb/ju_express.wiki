@@ -185,16 +185,17 @@ Operating environment of JU EXPRESS - BUS TICKET BOOKING APPLICATION is listed b
 
 
 ## 3.2 Non-Functional Requirements
+
     **1. Performance**<br />
         • The app should respond quickly to user inputs, with minimal delays.<br />
         • The app should support high loads during peak booking periods without crashing or slowing down.<br />
+
     **2. Security**<br />
         • The app must ensure data security.<br />
         • User profiles and sensitive information should be protected from unauthorized access.<br />
         • The payment process must have to be a secure way.<br />
 
     **3. Compatibility**<br />
-
         • The app should work on both iOS and Android platforms.<br />
         • The app should be compatible with various screen sizes and orientations.<br />
 
