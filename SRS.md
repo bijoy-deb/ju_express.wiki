@@ -142,7 +142,7 @@ Operating environment of JU EXPRESS - BUS TICKET BOOKING APPLICATION is listed b
 
 **6. As a registered user**<br />
      I want to log in with my username and password<br />
-    ** so that,** the system can authenticate me and I will be able to access the features that are only for registered users.<br />
+    **so that,** the system can authenticate me and I will be able to access the features that are only for registered users.<br />
     **Confirmation**<br />
       **•** Using username and password users will log in. The username can be a mobile number or email.<br />
       **•** If the customer didn’t complete the OTP process. In this case, they have to verify before login.<br />
@@ -157,10 +157,11 @@ Operating environment of JU EXPRESS - BUS TICKET BOOKING APPLICATION is listed b
 **8. As a registered user**<br />
      I want to update my password<br />
      **so that,** I can keep secure my password.<br />
-    ** Confirmation**<br />
+    **Confirmation**<br />
 
-        **•** The logged-in user will get the update password menu.<br />
-        **•** By inserting the current password the user can set a new password.<br />
+        **•**The logged-in user will get the update password menu.<br />
+        **•**By inserting the current password the user can set a new password.<br />
+
 **9. As a registered user**<br />
      I want to check the booking history<br />
      **so that,** I can see all of the bookings. <br />
