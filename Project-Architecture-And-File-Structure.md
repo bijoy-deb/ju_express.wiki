@@ -4,7 +4,8 @@ The architecture in software development is an important thing. Without maintain
 
 There are so many popular architectures available like Even-Driven, Client Server, Microservice, etc. On the "JU Express" mobile application I am using "**Clean Architecture with S.O.L.I.D principles**". This architecture is famous for the Flutter project. 
 
-![usecasediagram](https://github.com/user-attachments/assets/2e93c683-85ee-4a9b-a7fa-d32ef0a6a329)
+![Clean_Architecture ](https://github.com/user-attachments/assets/e3bf70eb-1867-4e8e-82cb-26bdf4fe265a)
+
 
 ## Design Pattern (BLoC)
 Design patterns are a toolkit of tried and tested solutions to common problems in software design. Even if you never encounter these problems, knowing patterns is still useful because it teaches you how to solve all sorts of problems using principles of object-oriented design.
