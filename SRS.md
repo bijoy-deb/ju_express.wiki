@@ -184,7 +184,7 @@ Operating environment of JU EXPRESS - BUS TICKET BOOKING APPLICATION is listed b
      • The user will search transactions for a specific date range.<br />
 
 
-## 3.2 Non-Functional Requirements
+## 3.2 Non-Functional Requirements<br />
 
     **1. Performance**<br />
         • The app should respond quickly to user inputs, with minimal delays.<br />
