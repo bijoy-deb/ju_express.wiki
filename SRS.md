@@ -158,15 +158,13 @@ Operating environment of JU EXPRESS - BUS TICKET BOOKING APPLICATION is listed b
      I want to update my password<br />
      **so that,** I can keep secure my password.<br />
     **Confirmation**<br />
-
-        **•**The logged-in user will get the update password menu.<br />
-        **•**By inserting the current password the user can set a new password.<br />
+      **•**The logged-in user will get the update password menu.<br />
+      **•**By inserting the current password the user can set a new password.<br />
 
 **9. As a registered user**<br />
      I want to check the booking history<br />
      **so that,** I can see all of the bookings. <br />
      **Confirmation**<br />
-
        • The logged-in user will get the booking history menu.<br />
        • It will display previous and active bookings for a specific date range.<br />
 
@@ -174,7 +172,6 @@ Operating environment of JU EXPRESS - BUS TICKET BOOKING APPLICATION is listed b
       I want deposit to my credit account<br />
       **so that**, I can book tickets using credit.<br />
       **Confirmation**<br />
-
       • The logged-in user will get the credit deposit menu.<br />
       • The user will insert the amount then, it will redirect to the payment page. If payment is successful then it will be added to the credit account.<br />
       • Show necessary message when payment is failed.<br />
@@ -183,7 +180,6 @@ Operating environment of JU EXPRESS - BUS TICKET BOOKING APPLICATION is listed b
       I want to check my statement<br />
       **so that,** I can see details of my transactions.<br />
       **Confirmation**<br />
-
      • The logged-in user will get the statement menu.<br />
      • The user will search transactions for a specific date range.<br />
 
