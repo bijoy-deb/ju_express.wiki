@@ -110,3 +110,26 @@
 1. Unsuccessful: Stay on the same page and will give an error message.
 1. Exception: Stay on the same page and will give an error message. 
 
+
+
+### 5. Use Case Name: User Registration to the Application
+**Actor:** User <br/>
+**Scenario:** 
+1. User can select a specific route from the home page to book a ticket easily. 
+1. After selecting the route rest process is same as "book a seat"
+
+**Exception:**
+1. Something went wrong
+1. No internet connection
+1. Other exceptions same as "Book a seat"
+
+**Precondition:**
+1. Must have a proper internet connection
+1. Other Preconditions same as "Book a seat"
+
+
+**Post condition:**
+1. Successful: User can get the ticket and the system will send a copy via SMS or Email. 
+1. Unsuccessful: Stay on the same page and will give an error message.
+1. Exception: Stay on the same page and will give an error message. 
+
