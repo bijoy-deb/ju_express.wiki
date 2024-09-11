@@ -1,6 +1,6 @@
 # Use Case details
 
-### Use Case Name: Book a Seat
+### 1. Use Case Name: Book a Seat
 **Actor:** User <br/>
 **Scenario:** 
 1. User has to search for trips using Origin, Destination, and Date.
