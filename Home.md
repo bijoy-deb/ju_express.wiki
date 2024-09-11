@@ -1,1 +1,1 @@
-Welcome to the ju_express wiki!
+JU Express is an API-based ticket-booking mobile application. 
