@@ -12,18 +12,17 @@ counter_app/
     form_test.dart
 ```
 
-## Test Code to validate email
+## Test Code
 
 ```
-
 import 'package:flutter/foundation.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ju_express/source/utils/helper_functions.dart';
 import 'dart:io';
 
 void main() {
-  // Grouping related tests for the 'Home' feature
-  group('Home', () {
+  
+  group('Form', () {
 
     // Test case to validate behavior when the email is empty
     test('Empty Email Test', () {
@@ -54,4 +53,8 @@ void main() {
   });
 }
 ```
+
+## Test Result
+![testing_result](https://github.com/user-attachments/assets/a58c4831-00cc-44cb-b647-90bb48f54249)
+
 
