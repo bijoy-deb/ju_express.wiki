@@ -1,2 +1,1 @@
-# Bijoy Chandra Debnath
- - CSE202301140
+# Bijoy Chandra Debnath - CSE202301140
