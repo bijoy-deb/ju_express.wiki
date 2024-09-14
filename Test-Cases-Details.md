@@ -6,6 +6,7 @@ Pre-condition: User has launched the app and is on the trip search page.<br/>
 **Steps:**<br/>
 1. Select From, To, and date
 1. Click Search button<br/>
+
 Expected Result: The system should display available trips based on the provided search criteria.<br/>
 Post-condition: The available bus trips are shown to the user.<br/>
 
