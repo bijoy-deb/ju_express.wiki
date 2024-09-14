@@ -23,7 +23,7 @@ Pre-condition:  User has successfully searched for a bus trip.<br/>
 
 Expected Result: The seat should be booked, and the user should receive the ticket via email/SMS.<br/>
 Post-condition: The booking confirmation and ticket are issued to the user.<br/>
-## Test Case 2: Book a seat
+## Test Case 2: Download a ticket
 
 ##Test Case ID: TC_003<br/>
 Test Scenario: Guest user downloads an existing ticket.<br/>
