@@ -23,5 +23,17 @@ Pre-condition:  User has successfully searched for a bus trip.<br/>
 
 Expected Result: The seat should be booked, and the user should receive the ticket via email/SMS.<br/>
 Post-condition: The booking confirmation and ticket are issued to the user.<br/>
+## Test Case 2: Book a seat
+
+##Test Case ID: TC_003<br/>
+Test Scenario: Guest user downloads an existing ticket.<br/>
+Pre-condition:  Must have an active ticket.<br/>
+**Steps:**<br/>
+1. Select Download menu.
+1. Insert PNR and mobile number.
+1. Submit.
+
+Expected Result: If the provided PNR and mobile number are valid give the ticket for download otherwise show an error message.<br/>
+Post-condition: User will be able to download the ticket.<br/>
 
 <img width="1435" alt="image" src="https://github.com/user-attachments/assets/7d253206-9734-4e5b-ab9d-45aa3f1d5d6c">
