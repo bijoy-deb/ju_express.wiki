@@ -1,13 +1,13 @@
 # Test case details
 ## Test Case 1: Search available trips
-Test Case ID: TC_001
-Test Scenario: Guest user searches for available bus trips based on origin, destination, and date.
-Pre-condition: User has launched the app and is on the trip search page.
-**Steps:**
+Test Case ID: TC_001<br/>
+Test Scenario: Guest user searches for available bus trips based on origin, destination, and date.<br/>
+Pre-condition: User has launched the app and is on the trip search page.<br/>
+**Steps:**<br/>
 1. Select From, To, and date
-1. Click Search button
-Expected Result: The system should display available trips based on the provided search criteria.
-Post-condition: The available bus trips are shown to the user.
+1. Click Search button<br/>
+Expected Result: The system should display available trips based on the provided search criteria.<br/>
+Post-condition: The available bus trips are shown to the user.<br/>
 
 
 
