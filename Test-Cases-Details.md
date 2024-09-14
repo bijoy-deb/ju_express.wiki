@@ -5,7 +5,7 @@ Test Scenario: Guest user searches for available bus trips based on origin, dest
 Pre-condition: User has launched the app and is on the trip search page.
 **Steps:**
 1. Select From, To, and date
-2. Click Search button
+1. Click Search button
 Expected Result: The system should display available trips based on the provided search criteria.
 Post-condition: The available bus trips are shown to the user.
 
